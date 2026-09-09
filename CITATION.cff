@@ -3,13 +3,19 @@ message: "If you use this code or these result files, please cite the repository
 title: "Two instantiations of a published DoH-detection protocol on CIRA-CIC-DoHBrw-2020: case-study code and results"
 type: software
 authors:
-  - family-names: "Barbosa de Souza, Ronaldo M. Salles, Paulo César Pellanda"
-    given-names: "Edson"
+  - given-names: "Edson"
+    family-names: "Barbosa de Souza"
+    affiliation: "Military Institute of Engineering (IME), Rio de Janeiro, Brazil"
+  - given-names: "Ronaldo M."
+    family-names: "Salles"
+    affiliation: "Military Institute of Engineering (IME), Rio de Janeiro, Brazil"
+  - given-names: "Paulo César"
+    family-names: "Pellanda"
     affiliation: "Military Institute of Engineering (IME), Rio de Janeiro, Brazil"
 version: "1.0.0"
 date-released: "2026-09-07"
 license: MIT
-repository-code: "https://github.com/<USER>/<REPO>"   # TODO: replace after creating the repository
+repository-code: "https://github.com/edsonIME/RSL_Intrusion_Detection_Encrypted_Traffic"
 keywords:
   - intrusion detection
   - encrypted traffic
@@ -20,8 +26,15 @@ preferred-citation:
   type: article
   title: "Intrusion Detection in Encrypted Network Traffic: A Systematic Review and Validity-Oriented Analysis of Learning-Based Approaches"
   authors:
-    - family-names: "Barbosa de Souza"
-      given-names: "Edson"
+    - given-names: "Edson"
+      family-names: "Barbosa de Souza"
+      affiliation: "Military Institute of Engineering (IME), Rio de Janeiro, Brazil"
+    - given-names: "Ronaldo M."
+      family-names: "Salles"
+      affiliation: "Military Institute of Engineering (IME), Rio de Janeiro, Brazil"
+    - given-names: "Paulo César"
+      family-names: "Pellanda"
+      affiliation: "Military Institute of Engineering (IME), Rio de Janeiro, Brazil"
   journal: "International Journal of Information Security"
   year: 2026
-  notes: "Under review (revise and resubmit)."   
+  notes: "Under review (revise and resubmit)."
