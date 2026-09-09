@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or these result files, please cite the repository and the accompanying paper."
+title: "Two instantiations of a published DoH-detection protocol on CIRA-CIC-DoHBrw-2020: case-study code and results"
+type: software
+authors:
+  - family-names: "Barbosa de Souza, Ronaldo M. Salles, Paulo César Pellanda"
+    given-names: "Edson"
+    affiliation: "Military Institute of Engineering (IME), Rio de Janeiro, Brazil"
+version: "1.0.0"
+date-released: "2026-09-07"
+license: MIT
+repository-code: "https://github.com/<USER>/<REPO>"   # TODO: replace after creating the repository
+keywords:
+  - intrusion detection
+  - encrypted traffic
+  - DNS over HTTPS
+  - data leakage
+  - reproducibility
+preferred-citation:
+  type: article
+  title: "Intrusion Detection in Encrypted Network Traffic: A Systematic Review and Validity-Oriented Analysis of Learning-Based Approaches"
+  authors:
+    - family-names: "Barbosa de Souza"
+      given-names: "Edson"
+  journal: "International Journal of Information Security"
+  year: 2026
+  notes: "Under review (revise and resubmit)."   
