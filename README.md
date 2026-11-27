@@ -77,6 +77,7 @@ The two protocols therefore yield the same performance within Monte Carlo variab
 │   ├── Supplementary_Material_S2_PRISMA_2020_Checklist.xlsx
 │   ├── Supplementary_Material_S3_Case_Study_Records.zip
 │   ├── S1_change_log.csv              # cell-by-cell changes of S1 in the second-round revision
+│   ├── S1_change_log_v2.0.1.csv       # post-review adjustments of S1 (per-dataset D4 columns, ref_no)
 │   └── s1_round2_tools/               # scripts that applied and verified those changes
 │
 └── docs/
@@ -97,7 +98,7 @@ data/
 └── l2-malicious.csv
 ```
 
-The files used for the reported campaign contained 269,643 flows (19,807 benign; 249,836 malicious); see [`data/README.md`](data/README.md) for the counts, the schema expectations and the deterministic sanitisation applied by both protocols.
+The files used for the reported campaign contained 269,643 flows (19,807 benign; 249,836 malicious); see [`data/README.md`](data/README.md) for the counts, the SHA-256 of the two input files, the schema expectations and the deterministic sanitisation applied by both protocols.
 
 Dataset reference:
 

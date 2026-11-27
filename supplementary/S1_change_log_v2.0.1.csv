@@ -1,0 +1,178 @@
+sheet,cell,column,key,old,new
+Coding,B3,ref_no,gumucsbacs2020comprehensive,,7
+Coding,B4,ref_no,lansky2021deep,,8
+Coding,B5,ref_no,dina2021intrusion,,9
+Coding,B6,ref_no,nassif2021machine,,10
+Coding,B7,ref_no,zhang2022comparative,,11
+Coding,B8,ref_no,halbouni2022machine,,12
+Coding,B9,ref_no,yang2022systematic,,13
+Coding,B10,ref_no,maseno2022systematic,,14
+Coding,B11,ref_no,thakkar2023review,,15
+Coding,B12,ref_no,momand2023systematic,,16
+Coding,B13,ref_no,abdulganiyu2023systematic,,17
+Coding,B14,ref_no,mahesh2024exploring,,3
+Coding,B15,ref_no,maseer2024meta,,18
+Coding,B16,ref_no,liu2024network,,19
+Coding,B17,ref_no,issa2024systematic,,20
+Coding,B18,ref_no,hendaoui2024advances,,21
+Coding,B19,ref_no,vourganas2024applications,,22
+Coding,B20,ref_no,sabeena2025comparative,,23
+Coding,B21,ref_no,janati2025intrusion,,24
+Coding,B22,ref_no,akuthota2025role,,25
+Coding,B23,ref_no,kohli2025comprehensive,,26
+Coding,B24,ref_no,zhang2025review,,27
+Coding,B25,ref_no,kalpani2025cutting,,28
+Coding,B26,ref_no,rehman2025systematic,,29
+Coding,B27,ref_no,fatima2025ai,,30
+Coding,B28,ref_no,vanin2022study,,66
+Coding,B29,ref_no,kumar2021research,,67
+Coding,B30,ref_no,alshaibi2022comparison,,68
+Coding,B31,ref_no,gheni2023using,,69
+Coding,B32,ref_no,wu2024current,,74
+Coding,B33,ref_no,ali2022deep,,72
+Coding,B34,ref_no,ali2024unveiling,,75
+Coding,B35,ref_no,swetha2025leveraging,,73
+Coding,B36,ref_no,diana2025overview,,70
+Coding,B37,ref_no,alwhbi2024encrypted,,94
+Coding,B38,ref_no,he2025machine,,95
+Coding,B39,ref_no,dong2025deep,,104
+Coding,B40,ref_no,SAEED2026128978,,35
+Coding,B41,ref_no,goldschmidt2025network,,105
+Coding,B42,ref_no,lotfollahi2020deep,,107
+Coding,B44,ref_no,kotak2025vpn,,46
+Coding,B45,ref_no,d2022establishing,,106
+Coding,B46,ref_no,pekar2024evaluating,,40
+Coding,B47,ref_no,engelen2021troubleshooting,,41
+Coding,B48,ref_no,rosay2022network,,42
+Coding,B49,ref_no,flood2024bad,,71
+Coding,B50,ref_no,wickramasinghe2025sok,,5
+Coding,B51,ref_no,ferriyan2021generating,,65
+Coding,B53,ref_no,injadat2020multi,54,80
+Coding,B54,ref_no,elhefnawy2020hybrid,55,81
+Coding,B55,ref_no,abirami2020building,56,51
+Coding,B56,ref_no,bagyalakshmi2020ddos,57,82
+Coding,B57,ref_no,mahbooba2021explainable,58,83
+Coding,B58,ref_no,gu2021effective,59,52
+Coding,B59,ref_no,zou2023hc,68,91
+Coding,B60,ref_no,nguyen2020poisoning,52,79
+Coding,B61,ref_no,mulyanto2020effectiveness,53,49
+Coding,B62,ref_no,liu2021gan,62,86
+Coding,B63,ref_no,andresini2021nearest,60,84
+Coding,B64,ref_no,wang2021deep,61,85
+Coding,B65,ref_no,altunay2023hybrid,63,54
+Coding,B66,ref_no,keserwani2023effective,67,90
+Coding,B67,ref_no,houssel2024towards,66,89
+Coding,B68,ref_no,li2025network,69,92
+Coding,B69,ref_no,devi2025machine,70,93
+Coding,B70,ref_no,kumar2023machine,74,96
+Coding,B71,ref_no,yang2023application,,97
+Coding,B72,ref_no,mali2025encrypted,,2
+Coding,B73,ref_no,jung2025mtl,75,62
+Coding,B74,ref_no,tong2025encrypted,76,77
+Coding,B75,ref_no,xiaoqing2025network,34,99
+Coding,B76,ref_no,li2025encryptovision,35,56
+Coding,B77,ref_no,sharma2025hybrid,36,100
+Coding,B78,ref_no,durairaju2025bootstrap,77,98
+Coding,B79,ref_no,zuo2025metc,78,63
+Coding,B80,ref_no,wang2025mfsi,79,78
+Coding,B81,ref_no,shen2025robust,80,64
+Coding,B82,ref_no,chen2025trafficclip,81,57
+Coding,B83,ref_no,dong2025cnn,82,101
+Coding,B84,ref_no,yin2025btrformer,85,58
+Coding,B85,ref_no,li2025st,83,59
+Coding,B86,ref_no,qin2025detection,,102
+Coding,B87,ref_no,liu2025transeca,86,103
+Coding,B88,ref_no,nguyen2023method,,108
+Coding,B89,ref_no,suhinterpretable2025,,109
+Coding,B90,ref_no,GoogleHTTPSReport,,1
+Coding,B91,ref_no,kaufman2012leakage,,6
+Coding,B93,ref_no,waisberg2023gpt,,87
+Coding,B94,ref_no,dubey2024llama,,88
+Coding,B95,ref_no,he2023adversarial,,114
+Coding,AT1,header,D4_dataset_classes,,D4_dataset_classes
+Coding,AU1,header,D4_profile,,D4_profile
+Coding,AT42,D4_dataset_classes,lotfollahi2020deep,,ISCXVPN2016 = Low; USTC-TFC2016 = Low
+Coding,AU42,D4_profile,lotfollahi2020deep,,uniform
+Coding,AT43,D4_dataset_classes,he2020image,,ISCXVPN2016 = Low
+Coding,AU43,D4_profile,he2020image,,uniform
+Coding,AT44,D4_dataset_classes,kotak2025vpn,,"ISCXVPN2016 = Low; other:VPN time-series dataset (Kotak et al., Zenodo 13301379) = High"
+Coding,AU44,D4_profile,kotak2025vpn,,mixed
+Coding,AT53,D4_dataset_classes,injadat2020multi,,CICIDS2017 = n/c; UNSW-NB15 = n/c
+Coding,AU53,D4_profile,injadat2020multi,,NR
+Coding,AT54,D4_dataset_classes,elhefnawy2020hybrid,,KDD CUP 99 = Low; UNSW-NB15 = n/c
+Coding,AU54,D4_profile,elhefnawy2020hybrid,,partly characterised
+Coding,AT55,D4_dataset_classes,abirami2020building,,KDD CUP 99 = Low; NSL-KDD = Low; Kyoto 2006+ = Low
+Coding,AU55,D4_profile,abirami2020building,,uniform
+Coding,AT56,D4_dataset_classes,bagyalakshmi2020ddos,,NSL-KDD = Low
+Coding,AU56,D4_profile,bagyalakshmi2020ddos,,uniform
+Coding,AT57,D4_dataset_classes,mahbooba2021explainable,,KDD CUP 99 = Low
+Coding,AU57,D4_profile,mahbooba2021explainable,,uniform
+Coding,AT58,D4_dataset_classes,gu2021effective,,UNSW-NB15 = n/c; CICIDS2017 = n/c; NSL-KDD = Low; Kyoto 2006+ = Low
+Coding,AU58,D4_profile,gu2021effective,,partly characterised
+Coding,AT59,D4_dataset_classes,zou2023hc,,NSL-KDD = Low; UNSW-NB15 = n/c
+Coding,AU59,D4_profile,zou2023hc,,partly characterised
+Coding,AT60,D4_dataset_classes,nguyen2020poisoning,,private = n/c
+Coding,AU60,D4_profile,nguyen2020poisoning,,NR
+Coding,AT61,D4_dataset_classes,mulyanto2020effectiveness,,NSL-KDD = Low; UNSW-NB15 = n/c; Bot-IoT = Low
+Coding,AU61,D4_profile,mulyanto2020effectiveness,,partly characterised
+Coding,AT62,D4_dataset_classes,liu2021gan,,NSL-KDD = Low; UNSW-NB15 = n/c; CICIDS2017 = n/c
+Coding,AU62,D4_profile,liu2021gan,,partly characterised
+Coding,AT63,D4_dataset_classes,andresini2021nearest,,KDD CUP 99 = Low; UNSW-NB15 = n/c; CICIDS2017 = n/c
+Coding,AU63,D4_profile,andresini2021nearest,,partly characterised
+Coding,AT64,D4_dataset_classes,wang2021deep,,KDD CUP 99 = Low; NSL-KDD = Low; UNSW-NB15 = n/c; CICIDS2017 = n/c
+Coding,AU64,D4_profile,wang2021deep,,partly characterised
+Coding,AT65,D4_dataset_classes,altunay2023hybrid,,UNSW-NB15 = n/c; X-IIoTID = n/c
+Coding,AU65,D4_profile,altunay2023hybrid,,NR
+Coding,AT66,D4_dataset_classes,keserwani2023effective,,UNSW-NB15 = n/c
+Coding,AU66,D4_profile,keserwani2023effective,,NR
+Coding,AT67,D4_dataset_classes,houssel2024towards,,NR = n/c
+Coding,AU67,D4_profile,houssel2024towards,,NR
+Coding,AT68,D4_dataset_classes,li2025network,,CICIDS2017 = n/c; UNSW-NB15 = n/c; CSE-CIC-IDS2018 = n/c
+Coding,AU68,D4_profile,li2025network,,NR
+Coding,AT69,D4_dataset_classes,devi2025machine,,CICIDS2017 = n/c; UNSW-NB15 = n/c
+Coding,AU69,D4_profile,devi2025machine,,NR
+Coding,AT70,D4_dataset_classes,kumar2023machine,,private = High
+Coding,AU70,D4_profile,kumar2023machine,,uniform
+Coding,AT72,D4_dataset_classes,mali2025encrypted,,UNSW-NB15 = n/c; ISCXTor2016 = Partial; other:phishing dataset = n/c
+Coding,AU72,D4_profile,mali2025encrypted,,partly characterised
+Coding,AT73,D4_dataset_classes,jung2025mtl,,CIRA-CIC-DoHBrw-2020 = High
+Coding,AU73,D4_profile,jung2025mtl,,uniform
+Coding,AT74,D4_dataset_classes,tong2025encrypted,,DAQUIC = High
+Coding,AU74,D4_profile,tong2025encrypted,,uniform
+Coding,AT75,D4_dataset_classes,xiaoqing2025network,,private = n/c
+Coding,AU75,D4_profile,xiaoqing2025network,,NR
+Coding,AT76,D4_dataset_classes,li2025encryptovision,,USTC-TFC2016 = Low; ISCXVPN2016 = Low; CICIoT2022 = n/c; CESNET-QUIC22 = High
+Coding,AU76,D4_profile,li2025encryptovision,,partly characterised
+Coding,AT77,D4_dataset_classes,sharma2025hybrid,,private = High
+Coding,AU77,D4_profile,sharma2025hybrid,,uniform
+Coding,AT78,D4_dataset_classes,durairaju2025bootstrap,,UNSW-NB15 = n/c; ISCXTor2016 = Partial; ISCXVPN2016 = Low
+Coding,AU78,D4_profile,durairaju2025bootstrap,,partly characterised
+Coding,AT79,D4_dataset_classes,zuo2025metc,,CIRA-CIC-DoHBrw-2020 = High; other:DoH-Tunnel-Traffic-HKD = High; other:DoH-DGA-Malware-Traffic-HKD = High; other:Android DoH dataset (authors) = High
+Coding,AU79,D4_profile,zuo2025metc,,uniform
+Coding,AT80,D4_dataset_classes,wang2025mfsi,,other:NUDT_MobileTraffic = High
+Coding,AU80,D4_profile,wang2025mfsi,,uniform
+Coding,AT81,D4_dataset_classes,shen2025robust,,CICIDS2017 = n/c; other:CIC-DDoS-2019 = n/c; CIRA-CIC-DoHBrw-2020 = High; USTC-TFC2016 = Low; other:CIC-IoV-2024 = n/c
+Coding,AU81,D4_profile,shen2025robust,,partly characterised
+Coding,AT82,D4_dataset_classes,chen2025trafficclip,,USTC-TFC2016 = Low; CICIoT2022 = n/c; ISCXVPN2016 = Low; ISCXTor2016 = Partial
+Coding,AU82,D4_profile,chen2025trafficclip,,partly characterised
+Coding,AT83,D4_dataset_classes,dong2025cnn,,CICIDS2017 = n/c
+Coding,AU83,D4_profile,dong2025cnn,,NR
+Coding,AT84,D4_dataset_classes,yin2025btrformer,,ISCXTor2016 = Partial; ISCXVPN2016 = Low; CICIoT2022 = n/c; USTC-TFC2016 = Low; CSTNET-TLS1.3 = High
+Coding,AU84,D4_profile,yin2025btrformer,,partly characterised
+Coding,AT85,D4_dataset_classes,li2025st,,USTC-TFC2016 = Low; ISCXVPN2016 = Low; CICIoT2022 = n/c
+Coding,AU85,D4_profile,li2025st,,partly characterised
+Coding,AT86,D4_dataset_classes,qin2025detection,,private = n/c
+Coding,AU86,D4_profile,qin2025detection,,NR
+Coding,AT87,D4_dataset_classes,liu2025transeca,,ISCXVPN2016 = Low
+Coding,AU87,D4_profile,liu2025transeca,,uniform
+Coding,AT88,D4_dataset_classes,nguyen2023method,,other:CIDDS-001 = n/c; other:CIDDS-002 = n/c
+Coding,AU88,D4_profile,nguyen2023method,,NR
+Coding,AT89,D4_dataset_classes,suhinterpretable2025,,other:Encrypted traffic feature dataset (Rehman and Nam 2023) = High
+Coding,AU89,D4_profile,suhinterpretable2025,,uniform
+Codebook,A30:G30,new variable,D4_dataset_classes,,"For every dataset in D1_datasets: Table 2 class mapped Yes -> High, Partial -> Partial, No -> Low; n/c for datasets marked n/c in Table 2 or not listed there, unless the documentation establishes encryption by construction (then High). D4_enc_fraction_class is the highest class in this list."
+Codebook,A31:G31,new variable,D4_profile,,"uniform: all classifiable datasets share one class and none is uncharacterised; mixed: classifiable datasets of different classes (D4 is the highest, so the study also evaluates on datasets of a lower class); partly characterised: at least one dataset is uncharacterised (n/c) and at least one is classified; NR: no evaluation dataset can be classified."
+Legend,B2,Version,,Corpus coding for the IJIS second-round revision (2026-11-27); supersedes the version of 2026-09-09 (see the Revision log below),"Corpus coding for the IJIS second-round revision, v2.0.1 (2026-11-27): adds the per-dataset D4 columns and refreshes ref_no; coding values unchanged since the version of 2026-11-27"
+Legend,A35:B35,revision log,ref_no,,"Refreshed with the reference-list numbers of the compiled revised manuscript (91 cited keys numbered, 90 values changed). The previous numbers followed an earlier version of the reference list. The BibTeX key remains the stable identifier."
+Legend,A36:B36,revision log,D4_dataset_classes / D4_profile,,"Two columns appended to the Coding sheet (after basis_V6) for the 39 primary studies: the class of every evaluation dataset under the Table 3 rule, and the profile of the study (uniform 13, mixed 1, partly characterised 14, NR 11). D4_enc_fraction_class is unchanged (High 11 / Partial 3 / Low 14 / NR 11); the new columns only make explicit how the highest-class rule was applied to studies that use several datasets."
+Legend,A37:B37,revision log,Codebook,,Definitions of D4_dataset_classes and D4_profile added after D4_enc_fraction_class.
+Legend,A38:B38,revision log,Formulas,,"validity_class, nominal_flag and all Prevalence formulas unchanged; no coded value changed."

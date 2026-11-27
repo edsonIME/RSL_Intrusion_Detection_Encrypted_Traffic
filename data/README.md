@@ -20,6 +20,22 @@ These are the counts recorded by the instrumented campaign for every run (`total
 
 The counts stated in the first revision of this file (19,805 / 249,840 / 269,645) did not match the input files and were corrected in the second-round revision.
 
+## Input file integrity
+
+The results in `results/instrumented/` were produced from the following files
+(SHA-256 computed on the exact files passed to `--data-dir`; the dataset itself
+is not redistributed):
+
+| File | Rows (excluding header) | SHA-256 |
+|---|---|---|
+| `l2-benign.csv` | 19,807 | `f5a96b741f1a2eeed65fe8f909c062205067a11ec0d2a2a0943e7748aa5191ff` |
+| `l2-malicious.csv` | 249,836 | `fcee1ecf8c73ae144565f934c1aedfff40b9d99ad7ddde9c7a764c7e9bd772fa` |
+
+A researcher who obtains the dataset can verify that the experiment is being
+repeated on the same bytes with `sha256sum l2-benign.csv l2-malicious.csv`
+(Linux/macOS) or `Get-FileHash -Algorithm SHA256 l2-*.csv` (Windows PowerShell)
+before running the scripts.
+
 Both protocols apply the same deterministic sanitisation to the candidate feature matrix: non-finite values are replaced by zero and values are clipped to ±1e9; no rows are removed.
 
 ## Expected schema
