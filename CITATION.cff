@@ -12,8 +12,8 @@ authors:
   - given-names: "Paulo César"
     family-names: "Pellanda"
     affiliation: "Military Institute of Engineering (IME), Rio de Janeiro, Brazil"
-version: "1.0.0"
-date-released: "2026-09-07"
+version: "2.0.0"
+date-released: "2026-11-27"
 license: MIT
 repository-code: "https://github.com/edsonIME/RSL_Intrusion_Detection_Encrypted_Traffic"
 keywords:
@@ -37,4 +37,4 @@ preferred-citation:
       affiliation: "Military Institute of Engineering (IME), Rio de Janeiro, Brazil"
   journal: "International Journal of Information Security"
   year: 2026
-  notes: "Under review (revise and resubmit)."
+  notes: "Under review (second-round revise and resubmit). Version 2.0.0 adds the instrumented re-execution of both protocols, the per-run/per-epoch records, per-sample outputs and checkpoints, and withdraws the first-revision validity-oriented result file (see results/archived_superseded/ERRATUM.md)."

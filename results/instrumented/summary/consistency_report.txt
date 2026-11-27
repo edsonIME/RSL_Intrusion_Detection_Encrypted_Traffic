@@ -1,0 +1,15 @@
+SELF-CONSISTENCY REPORT
+========================================================================
+[baseline] runs=30
+  argmax == (score > 0.5) on every sample: YES
+  logged AUC inside the bounds implied by (FPR, TPR): 30/30 runs
+  runs with F1 below the all-malicious reference (0.9619): 0
+  mean FPR=0.0130  mean TPR=0.9991  mean AUC=0.9996  mean upper bound=1.0000
+  selected epoch: mean=44.1 min=33 max=50
+
+[validity] runs=30
+  argmax == (score > 0.5) on every sample: YES
+  logged AUC inside the bounds implied by (FPR, TPR): 30/30 runs
+  runs with F1 below the all-malicious reference (0.9619): 0
+  mean FPR=0.0133  mean TPR=0.9991  mean AUC=0.9997  mean upper bound=1.0000
+  selected epoch: mean=45.6 min=35 max=50

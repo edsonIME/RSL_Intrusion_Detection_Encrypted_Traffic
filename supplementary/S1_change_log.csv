@@ -1,0 +1,179 @@
+sheet,cell,column,key,old_value,new_value
+Coding,AC42,D4_enc_fraction_class,lotfollahi2020deep,Partial,Low
+Coding,AK42,coding_notes,lotfollahi2020deep,,D4 recoded in the second-round revision (2026-11-27) under the revised Table 3 rule: Partial -> Low. Basis (Table 2 Enc. column / dataset documentation): ISCXVPN2016 = No (1.1%); USTC-TFC2016 = No (5.3%).
+Coding,AC43,D4_enc_fraction_class,he2020image,Partial,Low
+Coding,AK43,coding_notes,he2020image,,D4 recoded in the second-round revision (2026-11-27) under the revised Table 3 rule: Partial -> Low. Basis (Table 2 Enc. column / dataset documentation): ISCXVPN2016 = No (1.1%).
+Coding,AC44,D4_enc_fraction_class,kotak2025vpn,Partial,High
+Coding,AK44,coding_notes,kotak2025vpn,,"D4 recoded in the second-round revision (2026-11-27) under the revised Table 3 rule: Partial -> High. Basis (Table 2 Enc. column / dataset documentation): own VPN time-series dataset (Zenodo 13301379) is a VPN-tunnelled capture, i.e. encrypted by construction -> High; ISCXVPN2016 = No (1.1%)."
+Coding,AC54,D4_enc_fraction_class,elhefnawy2020hybrid,NR,Low
+Coding,AK54,coding_notes,elhefnawy2020hybrid,,D4 recoded in the second-round revision (2026-11-27) under the revised Table 3 rule: NR -> Low. Basis (Table 2 Enc. column / dataset documentation): KDD CUP 99 = No; UNSW-NB15 = n/c.
+Coding,AC55,D4_enc_fraction_class,abirami2020building,NR,Low
+Coding,AK55,coding_notes,abirami2020building,,D4 recoded in the second-round revision (2026-11-27) under the revised Table 3 rule: NR -> Low. Basis (Table 2 Enc. column / dataset documentation): KDD CUP 99 = No; NSL-KDD = No; Kyoto 2006+ = No.
+Coding,AC56,D4_enc_fraction_class,bagyalakshmi2020ddos,NR,Low
+Coding,AK56,coding_notes,bagyalakshmi2020ddos,,D4 recoded in the second-round revision (2026-11-27) under the revised Table 3 rule: NR -> Low. Basis (Table 2 Enc. column / dataset documentation): NSL-KDD = No.
+Coding,AC57,D4_enc_fraction_class,mahbooba2021explainable,NR,Low
+Coding,AK57,coding_notes,mahbooba2021explainable,,D4 recoded in the second-round revision (2026-11-27) under the revised Table 3 rule: NR -> Low. Basis (Table 2 Enc. column / dataset documentation): KDD CUP 99 = No.
+Coding,AC58,D4_enc_fraction_class,gu2021effective,NR,Low
+Coding,AK58,coding_notes,gu2021effective,,D4 recoded in the second-round revision (2026-11-27) under the revised Table 3 rule: NR -> Low. Basis (Table 2 Enc. column / dataset documentation): NSL-KDD = No; Kyoto 2006+ = No; UNSW-NB15 = n/c; CICIDS2017 = n/c.
+Coding,AC59,D4_enc_fraction_class,zou2023hc,NR,Low
+Coding,AK59,coding_notes,zou2023hc,,D4 recoded in the second-round revision (2026-11-27) under the revised Table 3 rule: NR -> Low. Basis (Table 2 Enc. column / dataset documentation): NSL-KDD = No; UNSW-NB15 = n/c.
+Coding,AC61,D4_enc_fraction_class,mulyanto2020effectiveness,NR,Low
+Coding,AK61,coding_notes,mulyanto2020effectiveness,,D4 recoded in the second-round revision (2026-11-27) under the revised Table 3 rule: NR -> Low. Basis (Table 2 Enc. column / dataset documentation): NSL-KDD = No; Bot-IoT = No; UNSW-NB15 = n/c.
+Coding,AC62,D4_enc_fraction_class,liu2021gan,NR,Low
+Coding,AK62,coding_notes,liu2021gan,,D4 recoded in the second-round revision (2026-11-27) under the revised Table 3 rule: NR -> Low. Basis (Table 2 Enc. column / dataset documentation): NSL-KDD = No; UNSW-NB15 = n/c; CICIDS2017 = n/c.
+Coding,AC63,D4_enc_fraction_class,andresini2021nearest,NR,Low
+Coding,AK63,coding_notes,andresini2021nearest,,D4 recoded in the second-round revision (2026-11-27) under the revised Table 3 rule: NR -> Low. Basis (Table 2 Enc. column / dataset documentation): KDD CUP 99 = No; UNSW-NB15 = n/c; CICIDS2017 = n/c.
+Coding,AC64,D4_enc_fraction_class,wang2021deep,NR,Low
+Coding,AK64,coding_notes,wang2021deep,,D4 recoded in the second-round revision (2026-11-27) under the revised Table 3 rule: NR -> Low. Basis (Table 2 Enc. column / dataset documentation): KDD CUP 99 = No; NSL-KDD = No; UNSW-NB15 = n/c; CICIDS2017 = n/c.
+Coding,AC72,D4_enc_fraction_class,mali2025encrypted,High,Partial
+Coding,AK72,coding_notes,mali2025encrypted,,D4 recoded in the second-round revision (2026-11-27) under the revised Table 3 rule: High -> Partial. Basis (Table 2 Enc. column / dataset documentation): ISCXTor2016 = Partial (10.7%); UNSW-NB15 = n/c; phishing dataset not characterised (carries no information).
+Coding,AC76,D4_enc_fraction_class,li2025encryptovision,Partial,High
+Coding,AK76,coding_notes,li2025encryptovision,,D4 recoded in the second-round revision (2026-11-27) under the revised Table 3 rule: Partial -> High. Basis (Table 2 Enc. column / dataset documentation): CESNET-QUIC22 = encrypted QUIC by construction -> High; USTC-TFC2016 = No (5.3%); ISCXVPN2016 = No (1.1%); CICIoT2022 = n/c.
+Coding,AC81,D4_enc_fraction_class,shen2025robust,Partial,High
+Coding,AK81,coding_notes,shen2025robust,,D4 recoded in the second-round revision (2026-11-27) under the revised Table 3 rule: Partial -> High. Basis (Table 2 Enc. column / dataset documentation): CIRA-CIC-DoHBrw-2020 = Yes (by design); USTC-TFC2016 = No (5.3%); CICIDS2017 = n/c; CIC-DDoS-2019 and CIC-IoV-2024 not characterised.
+Coding,AC83,D4_enc_fraction_class,dong2025cnn,Partial,NR
+Coding,AK83,coding_notes,dong2025cnn,,D4 recoded in the second-round revision (2026-11-27) under the revised Table 3 rule: Partial -> NR. Basis (Table 2 Enc. column / dataset documentation): CICIDS2017 = n/c (no evaluation dataset can be classified).
+Coding,AC84,D4_enc_fraction_class,yin2025btrformer,Partial,High
+Coding,AK84,coding_notes,yin2025btrformer,,D4 recoded in the second-round revision (2026-11-27) under the revised Table 3 rule: Partial -> High. Basis (Table 2 Enc. column / dataset documentation): CSTNET-TLS1.3 = Yes (100%); ISCXTor2016 = Partial (10.7%); ISCXVPN2016 = No (1.1%); USTC-TFC2016 = No (5.3%); CICIoT2022 = n/c.
+Coding,AC85,D4_enc_fraction_class,li2025st,Partial,Low
+Coding,AK85,coding_notes,li2025st,,D4 recoded in the second-round revision (2026-11-27) under the revised Table 3 rule: Partial -> Low. Basis (Table 2 Enc. column / dataset documentation): USTC-TFC2016 = No (5.3%); ISCXVPN2016 = No (1.1%); CICIoT2022 = n/c.
+Coding,AC87,D4_enc_fraction_class,liu2025transeca,Partial,Low
+Coding,AK87,coding_notes,liu2025transeca,,D4 recoded in the second-round revision (2026-11-27) under the revised Table 3 rule: Partial -> Low. Basis (Table 2 Enc. column / dataset documentation): ISCXVPN2016 = No (1.1%).
+Coding,G71,in_tables_3_6,yang2023application,Y,N
+Coding,D71,group,yang2023application,G4,G2
+Coding,K71,Corpus role / context,yang2023application,Discussed in Sec. 6 and Tables 3-6,Secondary (review) study: cited in the Sec. 6 narrative only; its row was removed from Tables 3-6 in the second-round revision because the paper reports no experiments of its own
+Coding,AK71,coding_notes,yang2023application,,Second-round revision (2026-11-27): row removed from Tables 3-6 (secondary study); in_tables_3_6 set to N and group set to G2.
+Coding,AJ87,evidence,liu2025transeca,"Final packet/header representation does not remove IP/ports; standard metrics reported. | Source evidence: Sec. 4.1, p.10: preprocessing 'implemented with the USTC-TL2016 tool' following Wang 2017: segmentation to 784 bytes, cleaning (retransmitted/corrupted/non-encrypted), image generation, IDX conversion. Whether headers are included (all-layers vs L7) and whether the tool's MAC/IP anonymisation was applied is not stated.","Whether IP addresses and ports are removed from the 784-byte representation is not stated (V1 = NR); standard metrics reported. | Source evidence: Sec. 4.1, p.10: preprocessing 'implemented with the USTC-TL2016 tool' following Wang 2017: segmentation to 784 bytes, cleaning (retransmitted/corrupted/non-encrypted), image generation, IDX conversion. Whether headers are included (all-layers vs L7) and whether the tool's MAC/IP anonymisation was applied is not stated."
+Coding,AK87,coding_notes,liu2025transeca,D4 recoded in the second-round revision (2026-11-27) under the revised Table 3 rule: Partial -> Low. Basis (Table 2 Enc. column / dataset documentation): ISCXVPN2016 = No (1.1%).,D4 recoded in the second-round revision (2026-11-27) under the revised Table 3 rule: Partial -> Low. Basis (Table 2 Enc. column / dataset documentation): ISCXVPN2016 = No (1.1%). | Second-round revision (2026-11-27): evidence wording aligned with V1 = NR (header inclusion and anonymisation not stated in the paper).
+Coding,AL2,validity_class,(blank spacer row),=,
+Coding,AM2,nominal_flag,(blank spacer row),=,
+Codebook,E29,Operational criterion,D4_enc_fraction_class,High corresponds to Yes (>=50% encrypted) in Table 2; Partial corresponds to 10–50%; Low corresponds to No (<10%); NR = encrypted share not characterised.,"Highest class among the evaluation datasets characterised in Table 2 of the manuscript (Enc. column): Yes -> High; Partial -> Partial; No -> Low. Datasets marked n/c in Table 2 carry no information. Datasets not listed in Table 2 are classified High only when their documentation establishes encryption by construction (QUIC, DoH, VPN-tunnelled or TLS-only captures) and are otherwise ignored; where a measured encrypted share exists it takes precedence over documentation. NR when no evaluation dataset can be classified. Table 2 thresholds: Yes = share of encrypted sessions >= 50%; Partial = 10-50%; No = < 10%."
+Codebook,F29,Where to look,D4_enc_fraction_class,Sec. 4 evidence / dataset papers,Manuscript Table 2 (Enc. column); dataset documentation for datasets outside Table 2
+Prevalence,C11,V1_sii_in_features,Y,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$L$3:$L$95,$B11)"
+Prevalence,D11,V1_sii_in_features,Y,=,"=IF($B$2=0,"""",C11/$B$2)"
+Prevalence,C12,V1_sii_in_features,N,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$L$3:$L$95,$B12)"
+Prevalence,D12,V1_sii_in_features,N,=,"=IF($B$2=0,"""",C12/$B$2)"
+Prevalence,C13,V1_sii_in_features,NR,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$L$3:$L$95,$B13)"
+Prevalence,D13,V1_sii_in_features,NR,=,"=IF($B$2=0,"""",C13/$B$2)"
+Prevalence,C14,V2_validation_protocol,Y,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$N$3:$N$95,$B14)"
+Prevalence,D14,V2_validation_protocol,Y,=,"=IF($B$2=0,"""",C14/$B$2)"
+Prevalence,C15,V2_validation_protocol,N,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$N$3:$N$95,$B15)"
+Prevalence,D15,V2_validation_protocol,N,=,"=IF($B$2=0,"""",C15/$B$2)"
+Prevalence,C16,V2_validation_protocol,NR,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$N$3:$N$95,$B16)"
+Prevalence,D16,V2_validation_protocol,NR,=,"=IF($B$2=0,"""",C16/$B$2)"
+Prevalence,C17,V3_preproc_before_split,Y,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$P$3:$P$95,$B17)"
+Prevalence,D17,V3_preproc_before_split,Y,=,"=IF($B$2=0,"""",C17/$B$2)"
+Prevalence,C18,V3_preproc_before_split,N,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$P$3:$P$95,$B18)"
+Prevalence,D18,V3_preproc_before_split,N,=,"=IF($B$2=0,"""",C18/$B$2)"
+Prevalence,C19,V3_preproc_before_split,NR,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$P$3:$P$95,$B19)"
+Prevalence,D19,V3_preproc_before_split,NR,=,"=IF($B$2=0,"""",C19/$B$2)"
+Prevalence,C20,V3_preproc_before_split,NA,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$P$3:$P$95,$B20)"
+Prevalence,D20,V3_preproc_before_split,NA,=,"=IF($B$2=0,"""",C20/$B$2)"
+Prevalence,C21,V4_resampling_before_split,Y,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$Q$3:$Q$95,$B21)"
+Prevalence,D21,V4_resampling_before_split,Y,=,"=IF($B$2=0,"""",C21/$B$2)"
+Prevalence,C22,V4_resampling_before_split,N,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$Q$3:$Q$95,$B22)"
+Prevalence,D22,V4_resampling_before_split,N,=,"=IF($B$2=0,"""",C22/$B$2)"
+Prevalence,C23,V4_resampling_before_split,NR,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$Q$3:$Q$95,$B23)"
+Prevalence,D23,V4_resampling_before_split,NR,=,"=IF($B$2=0,"""",C23/$B$2)"
+Prevalence,C24,V4_resampling_before_split,NA,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$Q$3:$Q$95,$B24)"
+Prevalence,D24,V4_resampling_before_split,NA,=,"=IF($B$2=0,"""",C24/$B$2)"
+Prevalence,C25,V5_split_strategy,random,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$R$3:$R$95,$B25)"
+Prevalence,D25,V5_split_strategy,random,=,"=IF($B$2=0,"""",C25/$B$2)"
+Prevalence,C26,V5_split_strategy,temporal,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$R$3:$R$95,$B26)"
+Prevalence,D26,V5_split_strategy,temporal,=,"=IF($B$2=0,"""",C26/$B$2)"
+Prevalence,C27,V5_split_strategy,grouped,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$R$3:$R$95,$B27)"
+Prevalence,D27,V5_split_strategy,grouped,=,"=IF($B$2=0,"""",C27/$B$2)"
+Prevalence,C28,V5_split_strategy,NR,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$R$3:$R$95,$B28)"
+Prevalence,D28,V5_split_strategy,NR,=,"=IF($B$2=0,"""",C28/$B$2)"
+Prevalence,C29,V5b_duplicates_removed,Y,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$S$3:$S$95,$B29)"
+Prevalence,D29,V5b_duplicates_removed,Y,=,"=IF($B$2=0,"""",C29/$B$2)"
+Prevalence,C30,V5b_duplicates_removed,N,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$S$3:$S$95,$B30)"
+Prevalence,D30,V5b_duplicates_removed,N,=,"=IF($B$2=0,"""",C30/$B$2)"
+Prevalence,C31,V5b_duplicates_removed,NR,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$S$3:$S$95,$B31)"
+Prevalence,D31,V5b_duplicates_removed,NR,=,"=IF($B$2=0,"""",C31/$B$2)"
+Prevalence,C32,V6_cross_dataset,Y,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$T$3:$T$95,$B32)"
+Prevalence,D32,V6_cross_dataset,Y,=,"=IF($B$2=0,"""",C32/$B$2)"
+Prevalence,C33,V6_cross_dataset,N,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$T$3:$T$95,$B33)"
+Prevalence,D33,V6_cross_dataset,N,=,"=IF($B$2=0,"""",C33/$B$2)"
+Prevalence,C34,V7a_accuracy_only,Y,1,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$V$3:$V$95,$B34)"
+Prevalence,D34,V7a_accuracy_only,Y,=,"=IF($B$2=0,"""",C34/$B$2)"
+Prevalence,C35,V7a_accuracy_only,N,38,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$V$3:$V$95,$B35)"
+Prevalence,D35,V7a_accuracy_only,N,=,"=IF($B$2=0,"""",C35/$B$2)"
+Prevalence,C36,V7b_fpr_or_confusion,Y,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$W$3:$W$95,$B36)"
+Prevalence,D36,V7b_fpr_or_confusion,Y,=,"=IF($B$2=0,"""",C36/$B$2)"
+Prevalence,C37,V7b_fpr_or_confusion,N,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$W$3:$W$95,$B37)"
+Prevalence,D37,V7b_fpr_or_confusion,N,=,"=IF($B$2=0,"""",C37/$B$2)"
+Prevalence,C38,V8_uncertainty,Y,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$X$3:$X$95,$B38)"
+Prevalence,D38,V8_uncertainty,Y,=,"=IF($B$2=0,"""",C38/$B$2)"
+Prevalence,C39,V8_uncertainty,N,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$X$3:$X$95,$B39)"
+Prevalence,D39,V8_uncertainty,N,=,"=IF($B$2=0,"""",C39/$B$2)"
+Prevalence,C40,V9_code_released,Y,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$Y$3:$Y$95,$B40)"
+Prevalence,D40,V9_code_released,Y,=,"=IF($B$2=0,"""",C40/$B$2)"
+Prevalence,C41,V9_code_released,N,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$Y$3:$Y$95,$B41)"
+Prevalence,D41,V9_code_released,N,=,"=IF($B$2=0,"""",C41/$B$2)"
+Prevalence,C42,V9_code_released,on-request,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$Y$3:$Y$95,$B42)"
+Prevalence,D42,V9_code_released,on-request,=,"=IF($B$2=0,"""",C42/$B$2)"
+Prevalence,C43,D2_dataset_public,Y,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$AA$3:$AA$95,$B43)"
+Prevalence,D43,D2_dataset_public,Y,=,"=IF($B$2=0,"""",C43/$B$2)"
+Prevalence,C44,D2_dataset_public,N,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$AA$3:$AA$95,$B44)"
+Prevalence,D44,D2_dataset_public,N,=,"=IF($B$2=0,"""",C44/$B$2)"
+Prevalence,C45,D2_dataset_public,mixed,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$AA$3:$AA$95,$B45)"
+Prevalence,D45,D2_dataset_public,mixed,=,"=IF($B$2=0,"""",C45/$B$2)"
+Prevalence,C46,D3_encrypted_claim,Y,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$AB$3:$AB$95,$B46)"
+Prevalence,D46,D3_encrypted_claim,Y,=,"=IF($B$2=0,"""",C46/$B$2)"
+Prevalence,C47,D3_encrypted_claim,N,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$AB$3:$AB$95,$B47)"
+Prevalence,D47,D3_encrypted_claim,N,=,"=IF($B$2=0,"""",C47/$B$2)"
+Prevalence,C48,D4_enc_fraction_class,High,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$AC$3:$AC$95,$B48)"
+Prevalence,D48,D4_enc_fraction_class,High,=,"=IF($B$2=0,"""",C48/$B$2)"
+Prevalence,C49,D4_enc_fraction_class,Partial,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$AC$3:$AC$95,$B49)"
+Prevalence,D49,D4_enc_fraction_class,Partial,=,"=IF($B$2=0,"""",C49/$B$2)"
+Prevalence,C50,D4_enc_fraction_class,Low,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$AC$3:$AC$95,$B50)"
+Prevalence,D50,D4_enc_fraction_class,Low,=,"=IF($B$2=0,"""",C50/$B$2)"
+Prevalence,C51,D4_enc_fraction_class,NR,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$AC$3:$AC$95,$B51)"
+Prevalence,D51,D4_enc_fraction_class,NR,=,"=IF($B$2=0,"""",C51/$B$2)"
+Prevalence,C52,RQ5_computational_cost,Y,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$AE$3:$AE$95,$B52)"
+Prevalence,D52,RQ5_computational_cost,Y,=,"=IF($B$2=0,"""",C52/$B$2)"
+Prevalence,C53,RQ5_computational_cost,N,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$AE$3:$AE$95,$B53)"
+Prevalence,D53,RQ5_computational_cost,N,=,"=IF($B$2=0,"""",C53/$B$2)"
+Prevalence,C54,RQ5_privacy,Y,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$AF$3:$AF$95,$B54)"
+Prevalence,D54,RQ5_privacy,Y,=,"=IF($B$2=0,"""",C54/$B$2)"
+Prevalence,C55,RQ5_privacy,N,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$AF$3:$AF$95,$B55)"
+Prevalence,D55,RQ5_privacy,N,=,"=IF($B$2=0,"""",C55/$B$2)"
+Prevalence,C56,RQ5_scalability,Y,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$AG$3:$AG$95,$B56)"
+Prevalence,D56,RQ5_scalability,Y,=,"=IF($B$2=0,"""",C56/$B$2)"
+Prevalence,C57,RQ5_scalability,N,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$AG$3:$AG$95,$B57)"
+Prevalence,D57,RQ5_scalability,N,=,"=IF($B$2=0,"""",C57/$B$2)"
+Prevalence,C58,RQ5_generalization,Y,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$AH$3:$AH$95,$B58)"
+Prevalence,D58,RQ5_generalization,Y,=,"=IF($B$2=0,"""",C58/$B$2)"
+Prevalence,C59,RQ5_generalization,N,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$AH$3:$AH$95,$B59)"
+Prevalence,D59,RQ5_generalization,N,=,"=IF($B$2=0,"""",C59/$B$2)"
+Prevalence,C60,QA_limitations_reported,Y,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$AI$3:$AI$95,$B60)"
+Prevalence,D60,QA_limitations_reported,Y,=,"=IF($B$2=0,"""",C60/$B$2)"
+Prevalence,C61,QA_limitations_reported,N,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$AI$3:$AI$95,$B61)"
+Prevalence,D61,QA_limitations_reported,N,=,"=IF($B$2=0,"""",C61/$B$2)"
+Prevalence,C62,scope,A,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$F$3:$F$95,$B62)"
+Prevalence,D62,scope,A,=,"=IF($B$2=0,"""",C62/$B$2)"
+Prevalence,C63,scope,B1,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$F$3:$F$95,$B63)"
+Prevalence,D63,scope,B1,=,"=IF($B$2=0,"""",C63/$B$2)"
+Prevalence,C64,scope,B2,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$F$3:$F$95,$B64)"
+Prevalence,D64,scope,B2,=,"=IF($B$2=0,"""",C64/$B$2)"
+Prevalence,C65,validity_class,sound,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$AL$3:$AL$95,$B65)"
+Prevalence,D65,validity_class,sound,=,"=IF($B$2=0,"""",C65/$B$2)"
+Prevalence,C66,validity_class,at-risk,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$AL$3:$AL$95,$B66)"
+Prevalence,D66,validity_class,at-risk,=,"=IF($B$2=0,"""",C66/$B$2)"
+Prevalence,C67,validity_class,indeterminate,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$AL$3:$AL$95,$B67)"
+Prevalence,D67,validity_class,indeterminate,=,"=IF($B$2=0,"""",C67/$B$2)"
+Prevalence,C68,nominal_flag,nominal,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$AM$3:$AM$95,$B68)"
+Prevalence,D68,nominal_flag,nominal,=,"=IF($B$2=0,"""",C68/$B$2)"
+Prevalence,C69,nominal_flag,substantive,=,"=COUNTIFS(Coding!$E$3:$E$95,""P"",Coding!$AM$3:$AM$95,$B69)"
+Prevalence,D69,nominal_flag,substantive,=,"=IF($B$2=0,"""",C69/$B$2)"
+Legend,B2,Version,,Final corpus coding used for the IJIS revised manuscript (2026-09-09),Corpus coding for the IJIS second-round revision (2026-11-27); supersedes the version of 2026-09-09 (see the Revision log below)
+Legend,A24,section header,,,Revision log — second-round revision (2026-11-27)
+Legend,A25:B25,revision log,D4_enc_fraction_class,,Recoded for the 39 primary studies under the revised Table 3 rule (highest class among the evaluation datasets characterised in Table 2; datasets outside Table 2 are High only when encrypted by construction; NR when nothing can be classified). 20 rows changed; distribution now High 11 / Partial 3 / Low 14 / NR 11 (previously High 8 / Partial 11 / Low 0 / NR 20). The basis of every changed row is recorded in coding_notes.
+Legend,A26:B26,revision log,nominal_flag,,Unchanged formula; liu2025transeca changes from substantive to nominal because D4 = Low. Encrypted-traffic claim classification now 15 nominal / 5 substantive (previously 14 / 6).
+Legend,A27:B27,revision log,yang2023application,,Secondary (review) study: in_tables_3_6 set to N and group set to G2; its row was removed from Tables 3-6 in the revised manuscript. Corpus counts (39 P / 41 S / 7 M) unchanged.
+Legend,A28:B28,revision log,liu2025transeca,,Evidence wording aligned with the V1 = NR coding: whether IP addresses and ports are removed from the 784-byte representation is not stated in the paper.
+Legend,A29:B29,revision log,Codebook,,Operational criterion of D4_enc_fraction_class replaced by the revised rule.
+Legend,A30:B30,revision log,Prevalence,,COUNTIFS formulas restored in columns C-D (the previous file stored cached values in cells whose formula element was empty). All counts other than D4 and nominal_flag reproduce the previous values.
+Legend,A31:B31,revision log,Coding,,Empty formula cells AL2:AM2 (blank spacer row) cleared.
+Legend,A32:B32,revision log,Cell notes,,68 internal audit notes (cell comments) removed from the Coding sheet; the full inventory is kept by the authors in S1_audit_notes_inventory.csv.

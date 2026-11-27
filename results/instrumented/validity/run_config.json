@@ -1,0 +1,23 @@
+{
+  "protocol": "validity",
+  "seeds": "42-71",
+  "hyper_parameters": {
+    "epochs": 50,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "dropout": 0.3,
+    "rf_estimators": 200
+  },
+  "log_test_per_epoch": true,
+  "device": "cuda",
+  "device_name": "NVIDIA A2",
+  "python": "3.10.16",
+  "torch": "2.7.1+cu126",
+  "cuda": "12.6",
+  "scikit_learn": "1.6.1",
+  "numpy": "2.1.3",
+  "pandas": "2.3.1",
+  "git_commit": null,
+  "command": "src/run_protocol_instrumented.py --protocol validity --data-dir /home/utilizador/Doutorado/datasets/CIRA-CIC-DoHBrw-2020/CSVs/Total_CSVs --seeds 42-71 --out-dir results/instrumented/validity --log-test-per-epoch",
+  "started_utc": "2026-11-23T14:54:40Z"
+}

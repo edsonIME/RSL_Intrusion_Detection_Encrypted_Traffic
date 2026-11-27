@@ -1,61 +1,33 @@
 # Results
 
-This directory contains the 30-run Monte Carlo results used to support the validity-oriented case study in Section 7.2.
+* `instrumented/baseline/` and `instrumented/validity/` — the campaign reported
+  in the manuscript (seeds 42–71, 50 epochs): `runs.csv` (one row per seed),
+  `epochs.csv` (one row per seed and epoch), `run_config.json`,
+  `per_sample/seed_<s>.npz` (y_true, y_score, y_pred, test row indices),
+  `checkpoints/seed_<s>.pt` (selected state, attention vector, selected
+  features, Min–Max parameters). Produced by `src/run_protocol_instrumented.py`;
+  see `docs/INSTRUMENTED_RERUN.md` for the column definitions.
+* `instrumented/summary/` — tables, figure and consistency report produced by
+  `src/aggregate_results.py`.
+* `archived_superseded/` — the first-revision result files, kept for
+  provenance only; see `ERRATUM.md` there.
 
-## Curated result files
+## Reported results (manuscript Tables 15–16; mean ± sample SD, n = 30, seeds 42–71)
 
-- `baseline_protocol_mccv.csv`
-- `validity_oriented_protocol_mccv.csv`
+| Protocol | F1-score | ROC AUC | Recall | Precision | FPR | Selected epoch |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Baseline | 0.9990 ± 0.0002 | 0.9996 ± 0.0002 | 0.9991 ± 0.0003 | 0.9990 ± 0.0003 | 0.0130 ± 0.0037 | 44.1 ± 4.4 |
+| Validity-oriented | 0.9990 ± 0.0003 | 0.9997 ± 0.0002 | 0.9991 ± 0.0004 | 0.9989 ± 0.0004 | 0.0133 ± 0.0044 | 45.6 ± 4.2 |
 
-Each file contains **30 genuine run rows only**. Historical aggregate `MEAN`/`SD` rows from the development notebook were removed from the curated validity-oriented CSV so that both files use the same tidy format.
+Paired difference baseline − validity-oriented: ΔF1 = +0.00001 ± 0.00033 (95 % CI [−0.00011, +0.00014]; Wilcoxon p = 0.87).
+Mean confusion matrix (TN / FP / FN / TP): baseline 3909.4 / 51.6 / 45.3 / 49922.7 on 53,929 test flows; validity-oriented 2931.4 / 39.6 / 33.9 / 37442.1 on 40,447 test flows.
 
-The numerical values themselves were preserved from the result files supplied with the case-study archive; only public-facing names and row organization were standardized.
-
-## Reported F1 results
-
-| Protocol | Runs | F1-score (mean ± sample SD) |
-| --- | ---: | ---: |
-| Baseline | 30 | 0.9990 ± 0.0002 |
-| Validity-oriented | 30 | 0.6496 ± 0.0021 |
-
-The matched seeds are 42–71.
-
-## Columns in the curated historical CSVs
-
-The archived CSVs contain the columns produced by the final notebooks:
-
-- `protocol`: public-facing protocol name added during repository curation;
-- `run`: Monte Carlo repetition number;
-- `seed`: random seed;
-- `auc`: ROC AUC;
-- `recall`: positive-class recall;
-- `precision`: positive-class precision;
-- `f1`: positive-class F1-score;
-- `accuracy`: accuracy;
-- `train_time_total`: total training time for the run;
-- `test_time_total`: total test inference time;
-- `train_time_epoch_mean`: mean epoch duration;
-- `train_time_epoch_std_in_run`: within-run SD of epoch durations;
-- `test_time_batch_mean`: mean test-batch inference time;
-- `test_time_batch_std_in_run`: within-run SD of test-batch inference times.
-
-## New executions
-
-The refactored scripts under `src/` additionally save, for every run:
-
-- exact dataset and partition counts;
-- `tn`, `fp`, `fn`, and `tp` confusion-matrix counts.
-
-This additional logging does **not** change the experimental protocol. It is included so that the split-distribution and confusion-matrix reporting requested during peer review can be reproduced directly from future executions.
-
-## Recomputing the summaries
-
-Run:
+Every number above, the paired tests, the realised effect of test-set epoch selection and the
+learning-curve table are reproduced from the committed files by:
 
 ```bash
-python src/summarize_results.py \
-  results/baseline_protocol_mccv.csv \
-  results/validity_oriented_protocol_mccv.csv
+python src/aggregate_results.py --root results/instrumented
+python analysis/full_analysis.py results/instrumented results/archived_superseded
+python analysis/feature_stability.py results/instrumented
+python analysis/make_figure.py results/instrumented figures
 ```
-
-The script ignores non-run aggregate rows if it is applied to older development CSVs and computes sample standard deviations using `ddof=1`.
