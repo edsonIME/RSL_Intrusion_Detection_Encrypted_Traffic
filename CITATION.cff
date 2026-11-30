@@ -1,41 +1,195 @@
+# Citation File Format (CFF) 1.2.0 — metadata for the IJIS Round-2 repository.
+# The definitive paper title, abstract, author sequence and keywords below
+# have been synchronised with the revised manuscript's template.tex.
+# Additional review details at the end of the file are YAML comments only.
+
 cff-version: 1.2.0
-message: "If you use this code or these result files, please cite the repository and the accompanying paper."
-title: "Two instantiations of a published DoH-detection protocol on CIRA-CIC-DoHBrw-2020: case-study code and results"
+message: >-
+  If you use the code, supplementary materials, or case-study results,
+  please cite the accompanying manuscript described in preferred-citation.
+title: "Intrusion Detection in Encrypted Network Traffic: A Systematic Review and Validity-Oriented Analysis of Learning-Based Approaches"
 type: software
+abstract: >-
+  Supporting research software, evidence-linked review materials and
+  instrumented records for the accompanying systematic literature review.
+  The review covers 87 records from 2020–2026 (39 primary experimental,
+  41 secondary, and 7 dataset/methodology papers), retrieved using Scopus,
+  IEEE Xplore Digital Library, Web of Science and Google Scholar, with
+  initial searches in May 2025 and updates through 2026. The case study
+  compares two composite evaluation protocols for DNS-over-HTTPS detection
+  on CIRA-CIC-DoHBrw-2020, each with 30 matched Monte Carlo repetitions.
+  The complete research questions, PRISMA flow, taxonomies, all 15 datasets
+  in manuscript Table 2, and the paths for S1, S2 and S3 are documented
+  in README.md; the fixed research-artifact snapshot is commit a0379ec5b266.
 authors:
   - given-names: "Edson"
     family-names: "Barbosa de Souza"
-    affiliation: "Military Institute of Engineering (IME), Rio de Janeiro, Brazil"
-	- given-names: "Paulo César"
+    affiliation: "Dept. of Defense Engineering, Military Institute of Engineering (IME), Rio de Janeiro, Brazil"
+  - given-names: "Paulo César"
     family-names: "Pellanda"
-    affiliation: "Military Institute of Engineering (IME), Rio de Janeiro, Brazil"
-  - given-names: "Ronaldo M."
+    affiliation: "Dept. of Defense Engineering, Military Institute of Engineering (IME), Rio de Janeiro, Brazil"
+  - given-names: "Ronaldo Moreira"
     family-names: "Salles"
-    affiliation: "CIICESI/ESTG, Polytechnic of Porto, Felgueiras, Portugal"
-  
+    affiliation: "CIICESI, ESTG, Polytechnic of Porto (IPP), Porto, Portugal"
 version: "2.0.2"
 date-released: "2026-11-27"
 license: MIT
 repository-code: "https://github.com/edsonIME/RSL_Intrusion_Detection_Encrypted_Traffic"
+url: "https://github.com/edsonIME/RSL_Intrusion_Detection_Encrypted_Traffic/blob/main/README.md"
 keywords:
-  - intrusion detection
-  - encrypted traffic
-  - DNS over HTTPS
-  - data leakage
-  - reproducibility
+  - "Encrypted-traffic intrusion detection"
+  - "Intrusion detection systems"
+  - "Deep learning"
+  - "Data leakage"
+  - "Validation protocols"
+  - "Shortcut learning"
+
+# The preferred citation is the submitted manuscript, not a published article.
+# Publication DOI, journal volume, issue and page numbers are intentionally
+# omitted until they actually exist.
 preferred-citation:
   type: article
   title: "Intrusion Detection in Encrypted Network Traffic: A Systematic Review and Validity-Oriented Analysis of Learning-Based Approaches"
   authors:
     - given-names: "Edson"
       family-names: "Barbosa de Souza"
-      affiliation: "Military Institute of Engineering (IME), Rio de Janeiro, Brazil"
-    - given-names: "Ronaldo M."
-      family-names: "Salles"
-      affiliation: "Military Institute of Engineering (IME), Rio de Janeiro, Brazil"
+      affiliation: "Dept. of Defense Engineering, Military Institute of Engineering (IME), Rio de Janeiro, Brazil"
     - given-names: "Paulo César"
       family-names: "Pellanda"
-      affiliation: "Military Institute of Engineering (IME), Rio de Janeiro, Brazil"
+      affiliation: "Dept. of Defense Engineering, Military Institute of Engineering (IME), Rio de Janeiro, Brazil"
+    - given-names: "Ronaldo Moreira"
+      family-names: "Salles"
+      affiliation: "CIICESI, ESTG, Polytechnic of Porto (IPP), Porto, Portugal"
   journal: "International Journal of Information Security"
   year: 2026
-  notes: "Under review (second-round revise and resubmit). Version 2.0.0 adds the instrumented re-execution of both protocols, the per-run/per-epoch records, per-sample outputs and checkpoints, and withdraws the first-revision validity-oriented result file (see results/archived_superseded/ERRATUM.md). Version 2.0.1 (post-review adjustments) adds the per-dataset D4 columns and refreshed reference numbers to Supplementary Material S1, and the SHA-256 of the input files to data/README.md; no code or result file changed. Version 2.0.2 makes analysis/feature_stability.py report the full per-(feature, seed) comparison of the Min-Max parameters (share of pairs whose minimum/maximum coincide, maximum relative range difference) instead of the median only; no experimental code or result file changed."
+  status: submitted
+  abstract: >-
+    Privacy-preserving transport protocols such as TLS 1.3 and QUIC limit payload
+    visibility, and learning-based intrusion detectors for encrypted traffic often report
+    performance under unrealistic assumptions. This paper presents a systematic review of
+    87 records from 2020–2026 (39 primary and 41 secondary studies, 7 dataset or
+    methodology papers), following PRISMA (Preferred Reporting Items for Systematic Reviews
+    and Meta-Analyses) and focused on methodological validity: input representation,
+    validation and model-selection protocols, preprocessing, resampling, splitting and
+    dataset characteristics. A complementary validity-oriented case study re-implements
+    Task 2 of a published DNS-over-HTTPS (DoH) detection protocol under two composite
+    instantiations across 30 matched Monte Carlo repetitions with per-epoch and per-run
+    logging: a baseline with pre-split feature ranking and scaling and test-set model
+    selection, and a validity-oriented protocol with training-only preprocessing,
+    validation-set model selection and a held-out test set. The two protocols yielded
+    statistically equivalent estimates (F1 $0.9990 ± 0.0002$ versus $0.9990 ± 0.0003$;
+    paired difference $+0.00001$, 95% CI $[−0.00011, +0.00014]$), and the realised bias of
+    selecting the reporting epoch on the test partition was $5 × 10⁻⁵$. On this benchmark
+    the at-risk choices did not measurably inflate the reported performance relative to the
+    validity-oriented protocol; near-ceiling figures are consistent with the separability
+    of the dataset rather than with evaluation artefacts, and are correspondingly weak
+    evidence of generalisation. A validity-aware taxonomy and best practices for
+    reproducible evaluation are also proposed. Overall, reported detection performance is
+    shaped by dataset characteristics and under-reported protocol choices; stricter
+    validation is needed before reported figures can be read as evidence of generalisation.
+  keywords:
+    - "Encrypted-traffic intrusion detection"
+    - "Intrusion detection systems"
+    - "Deep learning"
+    - "Data leakage"
+    - "Validation protocols"
+    - "Shortcut learning"
+  notes: >-
+    Revised Round-2 manuscript under review; not yet published.
+    Update bibliographic metadata after publication. The research-artifact
+    snapshot is commit a0379ec5b266 (tag v2.0.2-ijis-round2).
+
+# ---------------------------------------------------------------------------
+# MANUSCRIPT-CONSISTENCY INDEX — COMMENT-ONLY, NOT CITATION METADATA
+# These lines remain comments so GitHub/CFF parsers can read the file.
+# Full tables and executable workflows: README.md in the repository root.
+# ---------------------------------------------------------------------------
+# Source: template.tex, Section 3; PRISMA diagram Figure 1.
+# Corpus window: 2020–2026; initial searches: May 2025; alerts through 2026.
+# Initial Google Scholar query filter: 2020–2025 (not the final corpus window).
+# Bibliographic databases: Scopus, IEEE Xplore Digital Library,
+#                         Web of Science, Google Scholar.
+# PRISMA identification: eight queries (review-only + all-document by source).
+# Scopus:         433 review + 23,751 all-document = 24,184.
+# IEEE Xplore: 1,795 review + 19,135 all-document = 20,930.
+# Web of Science: 643 review + 21,870 all-document = 22,513.
+# Google Scholar: 511 review + 7,960 all-document = 8,471.
+# Total identified: 76,098; duplicates removed: 500; screened: 75,598.
+# Excluded at screening: 74,599; sought for retrieval: 999.
+# Not retrieved: 201; full texts assessed: 798; excluded: 711.
+# Included: 87 = 39 primary + 41 secondary + 7 dataset/methodology papers.
+# Publication-year counts: 2020=9; 2021=11; 2022=9; 2023=14;
+#                          2024=12; 2025=31; 2026=1 (total 87).
+#
+# Research questions (exact wording of manuscript Section 3.2):
+# RQ1: Which ML and DL architectures and techniques have been used for intrusion detection in encrypted network traffic?
+# RQ2: Among the approaches identified in RQ1, which appear most promising, and what limitations are reported?
+# RQ3: Which public datasets are most frequently used in recent studies, and what limitations do they present for encrypted-traffic intrusion detection?
+# RQ4: Which evaluation metrics are most commonly used to assess and compare the performance of the proposed intrusion detection systems?
+# RQ5: What challenges and limitations are reported in terms of computational cost, privacy, scalability, and generalization to real traffic for the identified approaches?
+#
+# Research scope (39 primary studies; manuscript Section 5 and Figure 4):
+# A = general IDS without an encrypted-traffic focus (19).
+# B1 = encrypted-traffic IDS with attack/malicious detection (7).
+# B2 = encrypted-traffic classification with non-IDS targets (13).
+# Operational coding: V1–V9 and D1–D4 (manuscript Table 3; S1).
+# Validity assessment: at-risk=23; indeterminate=14; sound=2.
+# D4 encryption-share classification: High=11; Partial=3; Low=14; NR=11.
+# Encrypted applicability among 20 explicit claims: nominal=15;
+# substantive=5. These are coding categories, not causal measurements.
+#
+# Datasets listed in manuscript Table 2 (15 rows; spelling preserved):
+# 01. KDD CUP 99
+# 02. NSL-KDD
+# 03. Kyoto 2006+
+# 04. UNSW-NB15
+# 05. ISCXVPN2016
+# 06. ISCXTor2016
+# 07. USTC-TFC2016
+# 08. CICIDS2017
+# 09. CSE-CIC-IDS2018
+# 10. Bot-IoT
+# 11. CIRA-CIC-DoHBrw-2020
+# 12. HIKARI-2021
+# 13. CICIoT2022
+# 14. X-IIoTID
+# 15. CSTNET-TLS1.3
+# The case-study benchmark is CIRA-CIC-DoHBrw-2020, Task 2.
+# Input files are not redistributed: data/l2-benign.csv, data/l2-malicious.csv.
+# Flows: 269,643 (19,807 benign; 249,836 malicious).
+# Baseline and validity-oriented: 30 seeds each (42–71), 50 epochs.
+# F1 baseline = 0.9990 ± 0.0002; validity-oriented = 0.9990 ± 0.0003.
+# Paired ΔF1 = +0.00001; 95% CI [-0.00011, +0.00014].
+# TOST F1 equivalence margin ±0.0005; p = 3.7 × 10⁻⁹ (conditional).
+# Test-epoch selection effect = 5 × 10⁻⁵ (case-study-specific).
+# The withdrawn historical validity result must not be cited as current.
+#
+# Supplementary materials named in the paper and reviewer response:
+# S1: supplementary/Supplementary_Material_S1_Corpus_Coding.xlsx
+# S2: supplementary/Supplementary_Material_S2_PRISMA_2020_Checklist.xlsx
+# S3: supplementary/Supplementary_Material_S3_Case_Study_Records.zip
+# S1 change logs: supplementary/S1_change_log.csv;
+#                 supplementary/S1_change_log_v2.0.1.csv.
+# Coding audit tools: supplementary/s1_round2_tools/.
+# Instrumented runs: results/instrumented/baseline/ and
+#                    results/instrumented/validity/ (runs.csv, epochs.csv,
+#                    run_config.json, per_sample/, checkpoints/).
+# Analysis: analysis/full_analysis.py, analysis/feature_stability.py,
+#           analysis/make_figure.py.
+# Methods and column definitions: docs/INSTRUMENTED_RERUN.md.
+# Historical withdrawal: results/archived_superseded/ERRATUM.md.
+# Input provenance and hashes: data/README.md.
+# README.md documents all RQs, coding decisions, datasets and file paths.
+# S1–S3 being in GitHub does not prove publisher-hosted supplement upload.
+#
+# BibTeX reference: synchronized with the repository README.md; manuscript
+# title and author order match the authoritative LaTeX source. The 2026 year
+# denotes the version under review, NOT a publication/acceptance year.
+# @article{souza_encrypted_traffic_slr_2026,
+#   author  = {Edson Barbosa de Souza and Paulo C{\'e}sar Pellanda and Ronaldo Moreira Salles},
+#   title   = {Intrusion Detection in Encrypted Network Traffic: A Systematic Review and Validity-Oriented Analysis of Learning-Based Approaches},
+#   journal = {International Journal of Information Security},
+#   year    = {2026},
+#   note    = {Revised Round-2 manuscript under review; update bibliographic metadata after publication}
+# }
+# ---------------------------------------------------------------------------
