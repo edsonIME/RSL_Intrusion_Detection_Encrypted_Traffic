@@ -6,12 +6,13 @@ authors:
   - given-names: "Edson"
     family-names: "Barbosa de Souza"
     affiliation: "Military Institute of Engineering (IME), Rio de Janeiro, Brazil"
-  - given-names: "Ronaldo M."
-    family-names: "Salles"
-    affiliation: "Military Institute of Engineering (IME), Rio de Janeiro, Brazil"
-  - given-names: "Paulo César"
+	- given-names: "Paulo César"
     family-names: "Pellanda"
     affiliation: "Military Institute of Engineering (IME), Rio de Janeiro, Brazil"
+  - given-names: "Ronaldo M."
+    family-names: "Salles"
+    affiliation: "CIICESI/ESTG, Polytechnic of Porto, Felgueiras, Portugal"
+  
 version: "2.0.2"
 date-released: "2026-11-27"
 license: MIT
