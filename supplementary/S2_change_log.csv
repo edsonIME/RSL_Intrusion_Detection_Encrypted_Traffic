@@ -1,0 +1,60 @@
+﻿sheet,cell,prisma_item,property,old,new
+PRISMA 2020,D1,,value,Location in the revised manuscript,Location in the manuscript (second revision)
+PRISMA 2020,F1,,value,Note / action,Note
+PRISMA 2020,F5,2,value,"Key corpus and method information is reported. Add only a concise source/timing sentence: Scopus, IEEE Xplore, Web of Science, and Google Scholar were initially searched in May 2025 and subsequently updated through alert services. Exact final source-specific update dates were not retained.","The Abstract (within the journal's 250-word limit) reports the objective, the number and types of records, the period covered, PRISMA reporting, the validity focus and the case-study result. Information sources and search dates (Section 3.5, Appendix C), registration status (Section 3.1) and funding (Statements and Declarations) are reported in the main text only."
+PRISMA 2020,D10,5,value,Sections 3.3 and 3.5; Section 5 (primary-study population and scope),"Sections 3.3 and 3.5; Section 5 (scope categories A/B1/B2, Fig. 4)"
+PRISMA 2020,D11,6,value,Section 3.5; Appendix B (Search Timing and Review-Process Details),Sections 3.1 and 3.5; Appendix C (Table 19)
+PRISMA 2020,D13,8,value,Section 3.5; Appendix B (Search Timing and Review-Process Details),Section 3.5; Section 8.2 (sixth limitation)
+PRISMA 2020,D14,9,value,Section 5; Appendix B; Supplementary Material S1 (Corpus Coding),Sections 5 and 6.3; Section 8.2 (sixth limitation); Supplementary Material S1 (Corpus Coding)
+PRISMA 2020,D15,10a,value,Section 5; Table coding_scheme; Supplementary Material S1,Section 5 (Table 3); Appendix D (Table 20); Supplementary Material S1
+PRISMA 2020,D16,10b,value,Section 5; Table coding_scheme; Supplementary Material S1,Section 5 (Table 3); Supplementary Material S1
+PRISMA 2020,D17,11,value,Sections 3.4 and 5; Section 6.3; Appendix B,"Section 3.4; Section 5 (Table 3, derived validity class); Section 6.3 (Table 8); Section 8.2 (sixth limitation)"
+PRISMA 2020,D18,12,value,Appendix B (Synthesis and assessment clarifications),Section 6.3 (Tables 9-11: counts and percentages); Section 8.2 (third limitation)
+PRISMA 2020,D19,13a,value,Section 5 (population P: trains and evaluates a detector and reports metrics); Section 3.5,Section 3.5 (definition of primary studies); Section 6.3 (synthesis restricted to the 39 primary studies)
+PRISMA 2020,D21,13c,value,Tables 3-6; Table validity_matrix; Table prevalence; Table datasets_rq3,Tables 4-7 (studies discussed individually); Table 8 (all 39 primary studies); Tables 9-11 (prevalence); Table 2 (datasets)
+PRISMA 2020,D22,13d,value,Section [prevalence] (descriptive prevalence counts and per-study matrix); Section 6 (narrative synthesis),"Section 6.3 (descriptive prevalence counts and per-study matrix, Tables 8-11); Sections 6.1-6.2 (narrative synthesis)"
+PRISMA 2020,D23,13e,value,Appendix B (Synthesis and assessment clarifications),"Not stated in the manuscript (scope categories A/B1/B2: Section 5, Fig. 4)"
+PRISMA 2020,D24,13f,value,Appendix B (Synthesis and assessment clarifications),Not stated in the manuscript (case study: Section 7.2)
+PRISMA 2020,D25,14,value,Section 8.2; Appendix B,Not stated in the manuscript; Section 8.2 (first and second limitations); Sections 3.3 and 3.5 (citation count not used)
+PRISMA 2020,F25,14,value,No formal assessment of publication/reporting bias was performed. The citation-threshold selection issue is discussed separately as a review-process limitation.,No formal assessment of publication/reporting bias was performed. Sections 3.3 and 3.5 state that citation count was not used for eligibility or exclusion.
+PRISMA 2020,D26,15,value,Appendix B (Synthesis and assessment clarifications),Not stated in the manuscript
+PRISMA 2020,D29,16b,value,Section 3.5; Fig. 1; Appendix B,Section 3.5; Fig. 1
+PRISMA 2020,F29,16b,value,The manuscript reports aggregate full-text exclusion counts and reasons. A study-level table of near-miss exclusions is not currently provided; no such list is retrospectively invented.,The manuscript reports aggregate full-text exclusion counts and reasons. A study-level list of excluded full texts is not provided.
+PRISMA 2020,D30,17,value,Tables 3-6 (34 primary studies); Table validity_matrix (all 39 primary studies); Table 1 (secondary surveys); Supplementary Material S1,Tables 4-7 (34 primary studies); Table 8 (all 39 primary studies); Table 1 (secondary surveys); Supplementary Material S1
+PRISMA 2020,F30,17,value,Thirty-four of the 39 primary studies are discussed individually in Tables 3-6; all 39 appear in the corpus-level matrix. S1 provides study-level coding and corpus metadata.,Thirty-four of the 39 primary studies are discussed individually in Tables 4-7; all 39 appear in the corpus-level matrix (Table 8). S1 provides study-level coding and corpus metadata.
+PRISMA 2020,D31,18,value,Table validity_matrix; Section 6.3; Supplementary Material S1,Table 8; Section 6.3; Supplementary Material S1
+PRISMA 2020,D32,19,value,Tables 3-6; Section 7.2 and case-study results table,"Tables 4-7; Section 7.2 (Tables 15-17, Fig. 5)"
+PRISMA 2020,D33,20a,value,Section 6.3; prevalence tables,Section 6.3 (Tables 9-11)
+PRISMA 2020,F33,20a,value,"Primary corpus n=39; scope A=19, B1=7, B2=13; validity classes: 2 sound, 23 at-risk, 14 indeterminate. Encrypted-traffic claims: 14 nominal and 6 substantive among 20 applicable studies.","Primary corpus n=39; scope A=19, B1=7, B2=13; validity classes: 2 sound, 23 at-risk, 14 indeterminate. Encrypted-traffic claims: 15 nominal and 5 substantive among 20 applicable studies."
+PRISMA 2020,D34,20b,value,Section 6.3; prevalence tables,Section 6.3 (Tables 9-11)
+PRISMA 2020,D35,20c,value,Appendix B (Synthesis and assessment clarifications),Not stated in the manuscript
+PRISMA 2020,D36,20d,value,Appendix B (Synthesis and assessment clarifications),Not stated in the manuscript
+PRISMA 2020,D37,21,value,Section 8.2; Appendix B,Not stated in the manuscript; Section 8.2 (first and second limitations)
+PRISMA 2020,D38,22,value,Appendix B,Not stated in the manuscript
+PRISMA 2020,D42,23c,value,Section 8.2; Appendix B,Section 8.2 (fourth and sixth limitations)
+PRISMA 2020,D43,23d,value,Section 7.1 (Table 7); Appendix checklist; Section 8.3,Section 7.1 (Table 13); Appendix G (Table 23); Section 8.3
+PRISMA 2020,D47,24c,value,Appendix B,Section 3.1 (protocol not registered)
+PRISMA 2020,D48,25,value,Declarations (Funding/Support),Statements and Declarations (Funding)
+PRISMA 2020,E48,25,value,Author confirmation required,Reported with limitation
+PRISMA 2020,F48,25,value,No funding/support statement is present in the current manuscript. The authors must confirm either the relevant funder/support and its role or that no specific funding was received. This cannot be inferred.,"Funding is reported: CAPES, Finance Code 001 (study financed in part). The role of the funder is not described."
+PRISMA 2020,D49,26,value,Declarations (Competing Interests),Statements and Declarations (Competing Interests)
+PRISMA 2020,D50,27,value,Data Availability; Supplementary Materials S1-S2; public code repository,Data and Code Availability; Supplementary Materials S1-S3; public repository
+PRISMA 2020,F50,27,value,S1: corpus coding/audit trail. S2: PRISMA 2020 checklist. The journal submission should include the supplementary files directly; a GitHub mirror is recommended for versioned reproducibility but should not be the sole copy.,"S1: corpus coding and audit trail. S2: PRISMA 2020 checklist. S3: per-run and per-epoch records of the case study. The instrumented implementation, per-sample outputs and model checkpoints are in the public repository."
+Summary,A5,,value,Author confirmation required,Total items
+Summary,B5,,value,"=COUNTIF('PRISMA 2020'!E:E,""Author confirmation required"")",=SUM(B2:B4)
+Summary,B6,,value,The checklist is aligned with the revised M7 plan. Exact source-specific search/update dates were not retained and are reported transparently rather than reconstructed.,Exact source-specific search and alert-update dates were not retained; Section 3.5 and Appendix C state this instead of reconstructing the dates.
+Summary,B7,,value,Submit S1/S2 with the journal; mirror the same version in the public GitHub repository for reproducibility.,"S1-S3, the code and the case-study records are in the public repository https://github.com/edsonIME/RSL_Intrusion_Detection_Encrypted_Traffic; the snapshot cited by the manuscript is given in its Data and Code Availability statement."
+Summary,A8,,value,,Revision
+Summary,B8,,value,,"14 Dec 2026: Location column updated to the second-revision manuscript; notes of items 2, 14, 16b, 17, 20a, 25 and 27 revised; internal working notes removed; status colours harmonised (green: Reported; yellow: Reported with limitation; grey: Not applicable); row heights fitted to the text. Cell-by-cell changes: S2_change_log.csv in the repository."
+PRISMA 2020,E11,6,fill,FFE2EFDA,FFFFF2CC
+PRISMA 2020,E17,11,fill,FFE2EFDA,FFFFF2CC
+PRISMA 2020,E23,13e,fill,FFFFF2CC,FFEDEDED
+PRISMA 2020,E24,13f,fill,FFE2EFDA,FFEDEDED
+PRISMA 2020,E35,20c,fill,FFFFF2CC,FFEDEDED
+PRISMA 2020,E36,20d,fill,FFE2EFDA,FFEDEDED
+PRISMA 2020,E45,24a,fill,FFFFF2CC,FFE2EFDA
+PRISMA 2020,E46,24b,fill,FFFFF2CC,FFE2EFDA
+PRISMA 2020,E47,24c,fill,FFFFF2CC,FFEDEDED
+PRISMA 2020,E2:E50,,drop-down list,"""Reported,To complete,Not applicable""","""Reported,Reported with limitation,Not applicable"""
+Summary,rows 6-8,,row height,unset,fitted to wrapped text
+PRISMA 2020,rows 3-50,,row height,fixed heights (several notes clipped),fitted to wrapped text (42 rows)
